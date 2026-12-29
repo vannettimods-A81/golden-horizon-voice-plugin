@@ -1,6 +1,6 @@
 # Golden Horizon Tour - voice plugin for American Truck Simulator
 
-Free voice plugin for the Steam Workshop mod **Golden Horizon - Voiced Guided Tour**: [WORKSHOP LINK]
+Free voice plugin for the Steam Workshop mod **Golden Horizon - Voiced Guided Tour** (Workshop page coming soon).
 
 You need both: the Workshop mod puts the job and the passengers in the game, this plugin gives them a voice.
 
@@ -36,7 +36,7 @@ While you drive the Golden Horizon tour, it plays the recorded voices of the gui
 
 It reads its own files, and it writes a log and its own notes in `Documents\American Truck Simulator\golden_horizon_tour`.
 
-The DLL is not digitally signed, so some antivirus programs may be suspicious of it. The VirusTotal report and the SHA-256 of the zip are on the release page. If your antivirus complains, please open an issue and say which one.
+The DLL is not digitally signed, so some antivirus programs may be suspicious of it. The SHA-256 of the zip is on the release page. If your antivirus complains, please open an issue and say which one.
 
 ## Requirements
 
