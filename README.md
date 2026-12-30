@@ -6,7 +6,7 @@ You need both: the Workshop mod puts the job and the passengers in the game, thi
 
 ## Download
 
-Open **Releases** on the right and download `GoldenHorizonTour_VoicePlugin_1.2.zip` (about 45 MB).
+Open **Releases** on the right and download the `GoldenHorizonTour_VoicePlugin` zip of the latest version (about 45 MB).
 Do not use the green "Code" button: it does not contain the plugin.
 
 ## Install
